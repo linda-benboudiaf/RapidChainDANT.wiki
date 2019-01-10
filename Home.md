@@ -5,6 +5,7 @@
 - Explication du "Proof of stake": <https://hackernoon.com/explain-delegated-proof-of-stake-like-im-5-888b2a74897d>
 - Rapid chain sharding: <https://eprint.iacr.org/2018/460.pdf>
 - Delegated POS vs POW <http://bytemaster.github.io/bitshares/2015/01/04/Delegated-Proof-of-Stake-vs-Proof-of-Work/>
+- Probleme des generaux byzantins : <https://www.radixdlt.com/post/why-proof-of-stake-is-a-powerful-alternative>
 
 ## WEB SITE
 https://lindaacc.github.io/RapidChainDANT/
