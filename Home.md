@@ -7,5 +7,6 @@
 - Delegated POS vs POW <http://bytemaster.github.io/bitshares/2015/01/04/Delegated-Proof-of-Stake-vs-Proof-of-Work/>
 - Probleme des generaux byzantins : <https://www.radixdlt.com/post/why-proof-of-stake-is-a-powerful-alternative>
 - Les consensus : <https://medium.com/learning-lab/proof-of-what-understand-the-distributed-consensuses-in-blockchain-1d9304ae4afe>
+- Proof of stake codé en GO : <https://medium.com/@mycoralhealth/code-your-own-proof-of-stake-blockchain-in-go-610cd99aa658>
 ## WEB SITE
 https://lindaacc.github.io/RapidChainDANT/
