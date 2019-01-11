@@ -10,5 +10,6 @@
 - Les consensus : <https://medium.com/learning-lab/proof-of-what-understand-the-distributed-consensuses-in-blockchain-1d9304ae4afe>
 - Proof of stake codé en GO : <https://medium.com/@mycoralhealth/code-your-own-proof-of-stake-blockchain-in-go-610cd99aa658>
 - Duniter systeme de reputation <https://duniter.org/fr/la-toile-de-confiance-en-d%C3%A9tail/>
+- Duniter impl du serveur <https://github.com/Bertrandbenj/juniter/tree/master/src/main/java/juniter/core>
 ## WEB SITE
 https://lindaacc.github.io/RapidChainDANT/
