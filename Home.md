@@ -14,9 +14,10 @@
 - Duniter systeme de reputation <https://duniter.org/fr/la-toile-de-confiance-en-d%C3%A9tail/>
 - Duniter impl du serveur <https://github.com/Bertrandbenj/juniter/tree/master/src/main/java/juniter/core>
 
-### Philosophies / ethiques
+### Philosophiques / éthiques
 
 - Arte bitnation : <https://www.arte.tv/fr/videos/080546-004-A/l-etat-sans-etat/>
+- DAO Decentralized Autonomous Organization: <https://blockchainhub.net/dao-decentralized-autonomous-organization/>
 
 
 ## WEB SITE
