@@ -1,4 +1,6 @@
 ## References
+
+### techniques
 - Explication du Bitcoin en FR: <https://www.ethereum-france.com/comprendre-la-blockchain-ethereum-article-1-bitcoin-premiere-implementation-de-la-blockchain-12/>
 - Créer une simple blockchain en java: <https://medium.com/programmers-blockchain/create-simple-blockchain-java-tutorial-from-scratch-6eeed3cb03fa>
 - partie 2 : <https://medium.com/programmers-blockchain/creating-your-first-blockchain-with-java-part-2-transactions-2cdac335e0ce>
@@ -11,5 +13,11 @@
 - Proof of stake codé en GO : <https://medium.com/@mycoralhealth/code-your-own-proof-of-stake-blockchain-in-go-610cd99aa658>
 - Duniter systeme de reputation <https://duniter.org/fr/la-toile-de-confiance-en-d%C3%A9tail/>
 - Duniter impl du serveur <https://github.com/Bertrandbenj/juniter/tree/master/src/main/java/juniter/core>
+
+### Philosophies / ethiques
+
+- Arte bitnation : <https://www.arte.tv/fr/videos/080546-004-A/l-etat-sans-etat/>
+
+
 ## WEB SITE
 https://lindaacc.github.io/RapidChainDANT/
